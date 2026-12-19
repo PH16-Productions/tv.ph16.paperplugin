@@ -2,7 +2,7 @@ package tv.ph16.paperplugin;
 
 import java.util.Optional;
 
-import javax.annotation.Generated;
+import javax.annotation.processing.Generated;
 
 import org.bukkit.configuration.Configuration;
 import org.bukkit.configuration.serialization.ConfigurationSerializable;
